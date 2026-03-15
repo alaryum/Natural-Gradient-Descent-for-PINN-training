@@ -1,0 +1,14 @@
+# Core
+torch>=2.0.0
+numpy>=1.24.0
+
+# PINNs framework
+torchphysics>=0.1.0
+pytorch-lightning>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
